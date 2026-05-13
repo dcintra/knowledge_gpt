@@ -15,7 +15,7 @@ cohere = "^3.2.1"
 faiss-cpu = "^1.7.3"
 openai = "^0.26.2"
 docx2txt = "^0.8"
-pillow = "^9.4.0"
+pillow = ">=9.4,<13.0"
 pypdf = "^3.3.0"
 tenacity = "^8.2.0"
 
